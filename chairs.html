@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Chairs | Maskan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="inner-navbar">
+        <a href="index.html" class="back-btn"><i class='bx bx-right-arrow-alt'></i> العودة للرئيسية</a>
+        <div class="nav-actions">
+            <button class="nav-btn login-btn" id="openLogin"><i class='bx bx-user'></i> <span>تسجيل الدخول</span></button>
+            <button class="nav-btn cart-btn" id="openCart"><i class='bx bx-shopping-bag'></i> <span class="cart-count">0</span></button>
+        </div>
+    </header>
+
+    <div class="category-header">
+        <h1>Minimal Chairs</h1>
+        <p>Ergonomic comfort meets clean, timeless silhouettes.</p>
+    </div>
+
+    <main class="products-container">
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=800');"></div>
+                <div class="product-details">
+                    <div>
+                        <h3>Lounge Armchair</h3>
+                        <span class="price">$180.00</span>
+                    </div>
+                    <button class="add-to-cart-btn" title="إضافة للسلة"><i class='bx bx-shopping-bag'></i></button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?q=80&w=800');"></div>
+                <div class="product-details">
+                    <div>
+                        <h3>Wooden Dining Chair</h3>
+                        <span class="price">$115.00</span>
+                    </div>
+                    <button class="add-to-cart-btn" title="إضافة للسلة"><i class='bx bx-shopping-bag'></i></button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?q=80&w=800');"></div>
+                <div class="product-details">
+                    <div>
+                        <h3>Bouclé Accent Chair</h3>
+                        <span class="price">$240.00</span>
+                    </div>
+                    <button class="add-to-cart-btn" title="إضافة للسلة"><i class='bx bx-shopping-bag'></i></button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1503602642458-232111445657?q=80&w=800');"></div>
+                <div class="product-details">
+                    <div>
+                        <h3>Minimalist Stool</h3>
+                        <span class="price">$75.00</span>
+                    </div>
+                    <button class="add-to-cart-btn" title="إضافة للسلة"><i class='bx bx-shopping-bag'></i></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>عن مَسْكَن</h3>
+                <p>علامة تجارية متخصصة في الديكورات المودرن والأثاث البسيط.</p>
+            </div>
+            <div class="footer-col">
+                <h3>تواصل معنا</h3>
+                <div class="footer-contact">
+                    <div class="item"><i class='bx bx-phone'></i> <span>01012345678</span></div>
+                    <div class="item"><i class='bx bx-envelope'></i> <span>support@maskanhome.com</span></div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>تابعنا</h3>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" class="social-icon"><i class='bx bxl-facebook'></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon"><i class='bx bxl-instagram'></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 Maskan Home Decor.</div>
+    </footer>
+
+    <!-- CART DRAWER -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>سلة التسوق (<span id="cartTotalItems">0</span>)</h3>
+            <button class="close-btn" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-body"></div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>الإجمالي:</span><span class="total-price">$0.00</span></div>
+            <button class="checkout-btn">إتمام الشراء</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
