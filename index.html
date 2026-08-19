@@ -264,5 +264,54 @@
     </aside>
 
     <script src="script.js"></script>
+
+    <!-- Checkout Details Modal -->
+<div class="modal-overlay" id="checkoutModal">
+    <div class="modal-card" style="max-width: 550px; max-height: 90vh; overflow-y: auto; text-align: right;">
+        <i class='bx bx-x close-modal' id="closeCheckout"></i>
+        <h2 style="font-family:'Cairo', sans-serif; color:#432b1d; margin-bottom:1rem;">تفاصيل الشحن وإتمام الطلب</h2>
+        
+        <form id="checkoutForm">
+            <div class="input-group" style="margin-bottom: 12px;">
+                <label style="display:block; margin-bottom:5px; font-weight:bold; color:#432b1d;">الاسم الثلاثي *</label>
+                <input type="text" id="shipFullName" placeholder="أدخل اسمك الثلاثي" required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px;">
+            </div>
+
+            <div class="input-group" style="margin-bottom: 12px;">
+                <label style="display:block; margin-bottom:5px; font-weight:bold; color:#432b1d;">العنوان بالتفصيل *</label>
+                <input type="text" id="shipAddress" placeholder="المحافظة، المدينة، اسم الشارع، رقم المبنى" required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px;">
+            </div>
+
+            <div style="display: flex; gap: 10px; margin-bottom: 12px;">
+                <div class="input-group" style="flex:1;">
+                    <label style="display:block; margin-bottom:5px; font-weight:bold; color:#432b1d;">رقم الهاتف *</label>
+                    <input type="tel" id="shipPhone" placeholder="01xxxxxxxxx" required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px;">
+                </div>
+                <div class="input-group" style="flex:1;">
+                    <label style="display:block; margin-bottom:5px; font-weight:bold; color:#432b1d;">رقم هاتف بديل *</label>
+                    <input type="tel" id="shipAltPhone" placeholder="01xxxxxxxxx" required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px;">
+                </div>
+            </div>
+
+            <div class="input-group" style="margin-bottom: 12px;">
+                <label style="display:block; margin-bottom:5px; font-weight:bold; color:#432b1d;">ملاحظات إضافية (اختياري)</label>
+                <textarea id="shipNotes" rows="2" placeholder="أي ملاحظات تخص التسليم أو التوصيل..." style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px; font-family:inherit;"></textarea>
+            </div>
+
+            <!-- ملخص الفاتورة والأسعار -->
+            <div style="background:#f9f7f4; padding:15px; border-radius:10px; margin: 15px 0; border: 1px solid #efeae2;">
+                <h4 style="font-family:'Cairo', sans-serif; color:#432b1d; margin-bottom:10px; font-size:1rem;">ملخص الطلب:</h4>
+                <div id="checkoutItemsList"></div>
+                <hr style="border:0; border-top:1px dashed #ccc; margin:10px 0;">
+                <div style="display:flex; justify-content:space-between; font-weight:bold; color:#a46d48; font-size:1.1rem;">
+                    <span>الإجمالي الكلي:</span>
+                    <span id="checkoutTotalPrice">$0.00</span>
+                </div>
+            </div>
+
+            <button type="submit" style="width:100%; padding:12px; background:#a46d48; color:#fff; border:none; border-radius:8px; font-weight:bold; font-family:'Cairo', sans-serif; cursor:pointer; font-size:1rem;">تأكيد إرسال الطلب</button>
+        </form>
+    </div>
+</div>
 </body>
 </html>
